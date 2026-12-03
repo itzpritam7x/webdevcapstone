@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learnify — discover practical courses, learn from experts and build skills for your future.">
+  <title>Learnify | Unlock Your Potential</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="#home" aria-label="Learnify home"><span class="logo-mark">L</span> Learnify</a>
+      <form class="nav-search" action="#courses" method="get" role="search">
+        <label class="sr-only" for="site-search">Search courses and topics</label>
+        <input id="site-search" name="q" type="search" placeholder="Search courses, topics...">
+        <button type="submit" aria-label="Search courses">⌕</button>
+      </form>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#categories">Categories</a><a href="#courses">Courses</a><a href="#instructors">Instructors</a>
+      </nav>
+      <div class="nav-actions"><a class="login-link" href="#contact">Login</a><a class="button button-small" href="#contact">Sign Up</a></div>
+      <details class="mobile-menu"><summary aria-label="Open navigation menu">☰</summary><nav aria-label="Mobile navigation"><a href="#categories">Categories</a><a href="#courses">Courses</a><a href="#instructors">Instructors</a><a href="#contact">Sign Up</a></nav></details>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">LEARN SOMETHING NEW EVERY DAY</p>
+          <h1>Unlock Your Potential with <span>Online Learning</span></h1>
+          <p>Join thousands of learners and access top-rated courses from expert instructors. Learn anytime, anywhere.</p>
+          <form class="hero-search" action="#courses" method="get">
+            <label class="sr-only" for="learn-search">What do you want to learn?</label>
+            <input id="learn-search" name="topic" type="search" placeholder="What do you want to learn?">
+            <button class="button" type="submit">Find Courses <span>→</span></button>
+          </form>
+          <div class="hero-trust"><div class="trust-avatars"><img src="images/avatar-a.svg" alt=""><img src="images/avatar-b.svg" alt=""><img src="images/avatar-c.svg" alt=""></div><p><strong>12,500+ learners</strong><br><span>building skills with Learnify</span></p></div>
+        </div>
+        <div class="hero-art"><img src="images/hero-learning.svg" alt="Illustration of an online learner studying at a computer with course materials"><div class="floating-note"><span class="note-icon">✓</span><span><strong>Learn at your pace</strong><small>Anytime, anywhere</small></span></div></div>
+      </div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="container">
+        <div class="section-title centered"><p class="eyebrow">FIND YOUR INTEREST</p><h2>Popular Categories</h2><p>Explore a subject and start building a skill that matters.</p></div>
+        <ul class="category-grid">
+          <li><a class="category-card" href="#courses"><span class="category-icon blue">⌘</span><strong>Development</strong><small>24 courses</small></a></li>
+          <li><a class="category-card" href="#courses"><span class="category-icon pink">✿</span><strong>Design</strong><small>18 courses</small></a></li>
+          <li><a class="category-card" href="#courses"><span class="category-icon green">▥</span><strong>Business</strong><small>16 courses</small></a></li>
+          <li><a class="category-card" href="#courses"><span class="category-icon violet">◉</span><strong>Languages</strong><small>12 courses</small></a></li>
+          <li><a class="category-card" href="#courses"><span class="category-icon orange">▦</span><strong>Academics</strong><small>20 courses</small></a></li>
+          <li><a class="category-card" href="#courses"><span class="category-icon yellow">♫</span><strong>Music</strong><small>9 courses</small></a></li>
+          <li><a class="category-card" href="#courses"><span class="category-icon coral">✺</span><strong>Lifestyle</strong><small>11 courses</small></a></li>
+          <li><a class="category-card" href="#courses"><span class="category-icon teal">⚗</span><strong>Science</strong><small>14 courses</small></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section courses-section" id="courses">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">LEARN FROM THE BEST</p><h2>Featured Courses</h2><p>Hand-picked courses to help you take the next step.</p></div><a class="text-link" href="#contact">Explore all courses <span>→</span></a></div>
+        <aside class="filter-bar" aria-label="Course filters">
+          <div class="filter-intro"><span class="filter-icon">☷</span><strong>Find your course</strong></div>
+          <label>Level <select name="level"><option>All levels</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></label>
+          <label>Price <select name="price"><option>All prices</option><option>Free</option><option>Paid</option></select></label>
+          <label class="check-filter"><input type="checkbox" name="certificate"> Certificate</label>
+        </aside>
+        <div class="course-grid">
+          <article class="course-card"><a href="#contact" class="course-image"><img src="images/web-development.svg" alt="Illustration of a computer screen showing web development code"><span class="course-badge">Bestseller</span></a><div class="course-body"><div class="course-meta"><span>DEVELOPMENT</span><span class="rating">★ 4.9 <small>(128)</small></span></div><h3><a href="#contact">Modern Web Development Bootcamp</a></h3><p>Learn HTML, CSS and responsive design by building real websites.</p><div class="course-footer"><span>◷ 12 hours · 32 lessons</span><strong>₹999</strong></div></div></article>
+          <article class="course-card"><a href="#contact" class="course-image"><img src="images/python.svg" alt="Illustration of a code editor and Python programming symbol"><span class="course-badge badge-green">Top Rated</span></a><div class="course-body"><div class="course-meta"><span>PROGRAMMING</span><span class="rating">★ 4.8 <small>(96)</small></span></div><h3><a href="#contact">Python Programming: Zero to Hero</a></h3><p>Build a strong foundation in Python with guided practical exercises.</p><div class="course-footer"><span>◷ 15 hours · 40 lessons</span><strong>₹1,199</strong></div></div></article>
+          <article class="course-card"><a href="#contact" class="course-image"><img src="images/analytics.svg" alt="Illustration of a business analytics dashboard with charts"><span class="course-badge badge-orange">New</span></a><div class="course-body"><div class="course-meta"><span>BUSINESS</span><span class="rating">★ 4.7 <small>(74)</small></span></div><h3><a href="#contact">Business Analytics Fundamentals</a></h3><p>Understand data, dashboards and insights for smarter decisions.</p><div class="course-footer"><span>◷ 10 hours · 26 lessons</span><strong>₹899</strong></div></div></article>
+        </div>
+        <div class="center"><a class="button button-outline" href="#contact">Browse all courses <span>→</span></a></div>
+      </div>
+    </section>
+
+    <section class="section instructors-section" id="instructors">
+      <div class="container instructor-layout">
+        <div><p class="eyebrow">LEARN WITH CONFIDENCE</p><h2>Guided by people<br>who <span>love to teach.</span></h2><p class="section-description">Learnify connects you with passionate instructors who turn complex topics into clear, practical lessons.</p><a class="text-link" href="#contact">Meet our instructors <span>→</span></a></div>
+        <div class="instructor-cards">
+          <article class="instructor-card"><div class="instructor-avatar avatar-one">AS</div><h3>Arjun Sharma</h3><p>Web Development</p><span>8 years of experience</span></article>
+          <article class="instructor-card"><div class="instructor-avatar avatar-two">MK</div><h3>Meera Kapoor</h3><p>Data & Analytics</p><span>Industry mentor</span></article>
+          <article class="instructor-card"><div class="instructor-avatar avatar-three">RV</div><h3>Rahul Verma</h3><p>Python & AI</p><span>50k+ students taught</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonial-section" id="testimonials">
+      <div class="container">
+        <div class="section-title centered"><p class="eyebrow">STUDENT STORIES</p><h2>Learning that makes a difference</h2><p>Hear from learners who took their next step with Learnify.</p></div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card"><div class="stars">★★★★★</div><blockquote>“The lessons are easy to follow and the projects helped me understand how websites are actually built.”</blockquote><div class="student"><img src="images/avatar-a.svg" alt="Portrait illustration of student Aanya"><span><strong>Aanya S.</strong><small>Web Development learner</small></span></div></article>
+          <article class="testimonial-card"><div class="stars">★★★★★</div><blockquote>“I finally feel confident writing Python. The course structure makes learning step by step really simple.”</blockquote><div class="student"><img src="images/avatar-b.svg" alt="Portrait illustration of student Rohan"><span><strong>Rohan M.</strong><small>Python learner</small></span></div></article>
+          <article class="testimonial-card"><div class="stars">★★★★★</div><blockquote>“A great place to explore new subjects. I can learn around my college schedule and track my progress.”</blockquote><div class="student"><img src="images/avatar-c.svg" alt="Portrait illustration of student Sara"><span><strong>Sara K.</strong><small>Business learner</small></span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-title centered"><p class="eyebrow">SIMPLE LEARNING PLANS</p><h2>Choose how you grow</h2><p>Start with the essentials and upgrade when you're ready.</p></div>
+        <div class="pricing-grid">
+          <article class="price-card"><h3>Starter</h3><p>For curious learners getting started.</p><div class="price">Free <small>/ forever</small></div><a class="button button-outline" href="#contact">Get started</a><ul><li>Access to selected free courses</li><li>Community learning space</li><li>Progress tracking</li></ul></article>
+          <article class="price-card featured-price"><span class="popular-label">MOST POPULAR</span><h3>Pro</h3><p>For learners ready to build more.</p><div class="price">₹499 <small>/ month</small></div><a class="button" href="#contact">Choose Pro</a><ul><li>All standard courses</li><li>Course completion certificates</li><li>Practice projects and resources</li></ul></article>
+          <article class="price-card"><h3>Premium</h3><p>For focused, guided learning.</p><div class="price">₹999 <small>/ month</small></div><a class="button button-outline" href="#contact">Choose Premium</a><ul><li>Everything in Pro</li><li>Mentor guidance sessions</li><li>Career preparation resources</li></ul></article>
+        </div>
+        <p class="pricing-note">Academic demonstration only. No payment is collected on this static website.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-layout">
+        <div><p class="eyebrow">TAKE THE FIRST STEP</p><h2>Start learning<br><span>today.</span></h2><p>Have a question or need help choosing a course? Send our team a message.</p><ul class="contact-points"><li>✓ Learn at your own pace</li><li>✓ Practical, skill-focused courses</li><li>✓ Friendly learner community</li></ul></div>
+        <form class="contact-form" action="#" method="get">
+          <h3>Get in touch</h3><p>Fill in your details and we'll help you find the right course.</p>
+          <label for="full-name">Full name <span>*</span></label><input id="full-name" name="name" type="text" placeholder="Enter your name" required>
+          <label for="email">Email address <span>*</span></label><input id="email" name="email" type="email" placeholder="name@example.com" required>
+          <label for="course-interest">Course you're interested in <span>*</span></label><select id="course-interest" name="course" required><option value="">Select a course</option><option>Web Development</option><option>Python Programming</option><option>Business Analytics</option><option>Design</option><option>Other</option></select>
+          <label for="message">Your message</label><textarea id="message" name="message" rows="3" placeholder="Tell us what you'd like to learn..."></textarea>
+          <button class="button submit-button" type="submit">Send inquiry <span>→</span></button>
+          <small class="form-note">This demo form is static and does not send personal information.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="logo" href="#home"><span class="logo-mark">L</span> Learnify</a><p>Learn anytime. Grow every day.<br>Your next skill starts here.</p></div>
+      <div class="footer-column"><h3>Explore</h3><a href="#categories">Categories</a><a href="#courses">Featured courses</a><a href="#pricing">Pricing</a></div>
+      <div class="footer-column"><h3>Learnify</h3><a href="#instructors">Our instructors</a><a href="#testimonials">Student stories</a><a href="#contact">Contact us</a></div>
+      <div class="footer-column"><h3>Follow us</h3><div class="social-links"><a href="#home" aria-label="Learnify on LinkedIn">in</a><a href="#home" aria-label="Learnify on Instagram">◎</a><a href="#home" aria-label="Learnify on YouTube">▶</a></div></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Learnify. Academic capstone project.</span><a href="#home">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
